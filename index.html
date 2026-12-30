@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>비욘드인테리어디자인 | 대구·경북 상업·주거 인테리어</title>
+<meta name="description" content="대구 북구 기반 상업·주거 인테리어 디자인 및 시공 스튜디오 비욘드인테리어디자인. 헤어샵·의류매장·피티샵·카페·주거 리모델링 포트폴리오 및 상담 010-5515-8577" />
+<meta name="keywords" content="비욘드인테리어, 비욘드인테리어디자인, 대구인테리어, 대구상가인테리어, 포항인테리어, 헤어샵인테리어, 옷가게인테리어, PT샵인테리어" />
+<link rel="canonical" href="https://idbeyond.kr/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="비욘드인테리어디자인" />
+<meta property="og:title" content="비욘드인테리어디자인 | 대구·경북 인테리어" />
+<meta property="og:description" content="반트온멘즈헤어 · AND NINI 두산점 · ONPT 재활피티샵. 상담·설계·시공 010-5515-8577" />
+<meta property="og:url" content="https://idbeyond.kr/" />
+<meta property="og:image" content="https://idbeyond.kr/images/hair-01.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+/*
+  Design Exploration (off-phone physical world):
+  1. An architectural limewash plaster wall & hairline brass-rule blueprint board
+  2. A warm terrazzo material sample tray inside a design studio
+  3. A glossy black storefront signage plate with engraved white lettering
+
+  Chosen: #1 — warm off-white limewash plaster (#F4F1EC) ground, obsidian architectural
+  ink (#141311), muted stone taupe (#9E9588) accent, and crisp 1px horizontal rules.
+  Built directly for 비욘드인테리어디자인 (Daegu Buk-gu commercial interior studio)
+  so the real project photos (반트온멘즈헤어 · AND NINI 두산점 · ONPT 재활피티샵 · L'ALLURE)
+  sit like mounted exhibition prints,
+  and the 4-field lead form reads like a clean site-survey request sheet.
+*/
+
+:root {
+  --bg: #F4F1EC;
+  --surface: #FAF8F5;
+  --ink: #141311;
+  --ink-muted: #524E47;
+  --rule: #D6D0C6;
+  --accent: #8F8577;
+  --dark-btn: #141311;
+  --dark-btn-ink: #FAF8F5;
+  --ok-bg: #E7EFE8;
+  --ok-ink: #1F4E2D;
+  --err-ink: #A3261E;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141311;
+    --surface: #1D1B18;
+    --ink: #F2EEE7;
+    --ink-muted: #B6AEA2;
+    --rule: #322E29;
+    --accent: #A99F91;
+    --dark-btn: #F2EEE7;
+    --dark-btn-ink: #141311;
+    --ok-bg: #1B3322;
+    --ok-ink: #B7E4C4;
+    --err-ink: #F49088;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  overflow-x: hidden;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+}
+
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; color: inherit; }
+
+/* Top Nav */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-mark {
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -0.04em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+  white-space: nowrap;
+}
+
+.brand-dot {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+
+.nav-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 10px;
+  min-height: 40px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+}
+
+.lead-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Container */
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* View switch */
+.view { display: none; }
+.view.active { display: block; }
+
+/* Hero */
+.hero {
+  padding: 36px 0 32px;
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wordmark {
+  font-size: clamp(64px, 16vw, 152px);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.06em;
+  color: var(--ink);
+}
+
+.wordmark .dot { color: var(--accent); }
+
+.hero-meta {
+  text-align: right;
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--ink);
+  margin: 18px 0 14px;
+}
+
+.hero-subrow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-bottom: 22px;
+}
+
+.hero-subrow h1 {
+  font-size: clamp(19px, 3vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.hero-services {
+  font-size: 14px;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.hero-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  cursor: pointer;
+}
+
+.hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--ink-muted);
+  padding-top: 10px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+}
+
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--dark-btn);
+  color: var(--dark-btn-ink);
+  border-color: var(--dark-btn);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--ink) 32%, transparent);
+}
+
+.btn-outline:hover {
+  border-color: var(--ink);
+}
+
+/* Sections */
+.section {
+  padding: 44px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: clamp(22px, 3.2vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.section-note {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+/* About Grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+@media (min-width: 760px) {
+  .about-grid {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+}
+
+.about-copy {
+  font-size: 17px;
+  line-height: 1.7;
+  letter-spacing: -0.015em;
+}
+
+.about-copy strong { font-weight: 700; }
+
+.facts-list {
+  border-top: 1px solid var(--rule);
+}
+
+.fact-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+}
+
+.fact-label {
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.fact-value {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Portfolio Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (min-width: 760px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+.photo-tile {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  transition: transform 0.15s ease;
+}
+
+.photo-tile:active { transform: scale(0.99); }
+
+.photo-tile img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-tile.wide { grid-column: span 2; }
+
+.photo-tile.wide img { aspect-ratio: 16 / 10; }
+
+.photo-cap {
+  padding: 9px 11px 11px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+@media (min-width: 760px) {
+  .photo-cap {
+    padding: 10px 14px 12px;
+    font-size: 13px;
+  }
+}
+
+.photo-cap strong {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 12.5px;
+}
+
+@media (min-width: 760px) {
+  .photo-cap strong { font-size: 13.5px; }
+}
+
+/* Project blocks */
+.project + .project {
+  margin-top: 38px;
+  padding-top: 34px;
+  border-top: 1px solid var(--rule);
+}
+
+.project-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+}
+
+.project-index {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 5px;
+}
+
+.project-name {
+  font-size: clamp(21px, 3vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.project-cat {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.project-links {
+  display: flex;
+  gap: 4px 14px;
+  flex-wrap: wrap;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.project-link:hover { color: var(--ink); }
+
+.project-desc {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  max-width: 64ch;
+}
+
+.project .gallery-grid {
+  margin-top: 16px;
+}
+
+/* Archive — 가로형 사진 (16:10) */
+.gallery-landscape {
+  grid-template-columns: 1fr;
+}
+
+.gallery-landscape .photo-tile img {
+  aspect-ratio: 16 / 10;
+}
+
+@media (min-width: 760px) {
+  .gallery-landscape {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-landscape .photo-tile:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.more-box {
+  margin-top: 18px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.more-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+/* Process */
+.process-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--rule);
+}
+
+@media (min-width: 760px) {
+  .process-grid {
+    grid-template-columns: repeat(4, 1fr);
+    border-top: none;
+    gap: 20px;
+  }
+}
+
+.step {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+@media (min-width: 760px) {
+  .step {
+    border-top: 1px solid var(--ink);
+    border-bottom: none;
+    padding: 16px 0 0;
+  }
+}
+
+.step-num {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+
+.step-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+/* Lead Filter Form */
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+@media (min-width: 760px) {
+  .form-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 48px;
+    align-items: start;
+  }
+}
+
+.form-intro h2 {
+  font-size: clamp(24px, 3.6vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.form-intro p {
+  font-size: 15px;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.direct-card {
+  border-top: 1px solid var(--ink);
+  padding-top: 14px;
+}
+
+.direct-num {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: inline-block;
+  margin: 4px 0 10px;
+}
+
+.form-sheet {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 24px 20px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: var(--ink);
+}
+
+.req {
+  color: var(--err-ink);
+  margin-left: 2px;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  font-size: 15px;
+  color: var(--ink);
+  outline: none;
+  border-radius: 0;
+  appearance: none;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--ink);
+}
+
+.textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.type-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.type-chip {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.type-chip.selected {
+  background: var(--dark-btn);
+  color: var(--dark-btn-ink);
+  border-color: var(--dark-btn);
+}
+
+.form-msg {
+  font-size: 13px;
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.form-msg.err { color: var(--err-ink); font-weight: 600; }
+
+.form-done {
+  display: none;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  padding: 18px;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.form-done.show { display: block; }
+
+.form-disclaimer {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+/* Inbox View */
+.inbox-head {
+  padding: 32px 0 18px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.inbox-list {
+  padding: 20px 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lead-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 18px;
+}
+
+.lead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.lead-phone {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.lead-time {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.lead-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.lead-facts span strong {
+  color: var(--ink-muted);
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.lead-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lead-actions .btn {
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  border: 1px dashed var(--rule);
+  color: var(--ink-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--rule);
+  padding: 26px 0 32px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+/* Sticky Bottom Bar */
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--surface) 95%, transparent);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--rule);
+  padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
+}
+
+.sticky-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 8px;
+}
+
+.bar-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border: 1px solid color-mix(in srgb, var(--ink) 26%, transparent);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.bar-btn.call {
+  background: transparent;
+  color: var(--ink);
+}
+
+.bar-btn.apply {
+  background: var(--dark-btn);
+  color: var(--dark-btn-ink);
+  border-color: var(--dark-btn);
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(14, 13, 12, 0.94);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lightbox.open { display: flex; }
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+}
+
+.lightbox-bar {
+  color: #F2EEE7;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 900px;
+}
+
+.lightbox-close {
+  min-height: 44px;
+  padding: 0 18px;
+  background: transparent;
+  color: #F2EEE7;
+  border: 1px solid rgba(242, 238, 231, 0.5);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand-mark" id="brandHome">beyond<span class="dot">.</span></a>
+    <nav class="nav-links" aria-label="주 메뉴">
+      <button type="button" class="nav-btn active" data-view="site" data-scroll="#portfolio">Works</button>
+      <button type="button" class="nav-btn" data-view="site" data-scroll="#process">Process</button>
+      <button type="button" class="nav-btn" data-view="site" data-scroll="#contact">Contact</button>
+      <button type="button" class="nav-btn" data-view="inbox">문의함 <span class="lead-badge" id="leadCount">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="view-site" class="view active">
+  <div class="wrap" id="top">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="wordmark">beyond<span class="dot">.</span></div>
+        <div class="hero-meta">
+          Daegu · Gyeongbuk<br />
+          Spatial Architecture &amp; Interior<br />
+          @id.beyond
+        </div>
+      </div>
+
+      <hr class="hero-rule" />
+
+      <div class="hero-subrow">
+        <h1>비욘드인테리어디자인</h1>
+        <div class="hero-services">Commercial · Residential · Branding · Design &amp; Build</div>
+      </div>
+
+      <div class="hero-frame" data-src="images/hair-01.jpg" data-cap="반트온멘즈헤어 · 내부 전경 (Vant on MEN'S HAIR)">
+        <img src="images/hair-01.jpg" alt="반트온멘즈헤어 내부 전경 — 거울과 시술 체어" />
+      </div>
+      <div class="hero-caption">
+        <span>Recent Work · 반트온멘즈헤어 (Vant on MEN'S HAIR)</span>
+        <span>Tap to enlarge</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-outline" id="heroApply">프로젝트 문의 →</a>
+        <a href="tel:010-5515-8577" class="btn btn-outline">010-5515-8577</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="about-copy">
+          대구·경북을 기반으로 <strong>공간의 결을 설계하고 완성</strong>하는 디자인 스튜디오입니다.
+          상업공간부터 주거·브랜드 플래그십까지, 기획과 설계, 3D 시뮬레이션, 시공 감리를 하나로 연결해
+          규모와 경계를 넘나드는 완성도 높은 공간을 만듭니다.
+        </div>
+        <div class="facts-list">
+          <div class="fact-row">
+            <span class="fact-label">Service Area</span>
+            <span class="fact-value">대구 · 경북 전역 (프로젝트별 협의)</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Scope</span>
+            <span class="fact-value">상업공간 · 주거 · 브랜드 · 리모델링</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Capability</span>
+            <span class="fact-value">공간 기획 · 3D 시각화 · 직접 시공</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">Direct</span>
+            <span class="fact-value"><a href="tel:010-5515-8577">010-5515-8577</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section-head">
+        <h2 class="section-title">Selected Works</h2>
+        <span class="section-note">최근 시공 현장 · 사진을 눌러 크게 볼 수 있습니다</span>
+      </div>
+
+      <article class="project" id="work-vanton">
+        <div class="project-head">
+          <div>
+            <div class="project-index">01 · 2026.10 준공</div>
+            <h3 class="project-name">반트온멘즈헤어</h3>
+            <div class="project-cat">맨즈헤어 · 포항 · 10평대 · Vant on MEN'S HAIR</div>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://www.instagram.com/id.beyond/p/DhAA4TSjsrs/">Instagram 게시물 ↗</a>
+          </div>
+        </div>
+        <p class="project-desc">질감이 살아있는 벽체와 블랙 톤으로, 맨즈헤어에 어울리는 차분한 무드를 완성했습니다.</p>
+        <div class="gallery-grid">
+          <div class="photo-tile" data-src="images/hair-02.jpg" data-cap="반트온멘즈헤어 · 외관 (Vant on MEN'S HAIR)">
+            <img src="images/hair-02.jpg" alt="반트온멘즈헤어 외관 — Vant on MEN'S HAIR 간판" loading="lazy" />
+            <div class="photo-cap"><strong>외관</strong><span>Vant on MEN'S HAIR</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/hair-03.jpg" data-cap="반트온멘즈헤어 · 거울과 간접조명">
+            <img src="images/hair-03.jpg" alt="반트온멘즈헤어 거울과 간접조명" loading="lazy" />
+            <div class="photo-cap"><strong>거울</strong><span>간접조명 디테일</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/hair-04.jpg" data-cap="반트온멘즈헤어 · 시술 체어와 블랙 수납장">
+            <img src="images/hair-04.jpg" alt="반트온멘즈헤어 시술 체어와 블랙 수납장" loading="lazy" />
+            <div class="photo-cap"><strong>시술 체어</strong><span>블랙 톤 마감</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/hair-05.jpg" data-cap="반트온멘즈헤어 · 벽 선반과 창">
+            <img src="images/hair-05.jpg" alt="반트온멘즈헤어 벽 선반과 창" loading="lazy" />
+            <div class="photo-cap"><strong>벽 선반</strong><span>창과 벽체 디테일</span></div>
+          </div>
+          <div class="photo-tile wide" data-src="images/hair-06.jpg" data-cap="반트온멘즈헤어 · 살롱 코너">
+            <img src="images/hair-06.jpg" alt="반트온멘즈헤어 살롱 코너" loading="lazy" />
+            <div class="photo-cap"><strong>살롱 코너</strong><span>작업대와 캐비닛</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" id="work-nini">
+        <div class="project-head">
+          <div>
+            <div class="project-index">02 · 2026.12 준공</div>
+            <h3 class="project-name">AND NINI 두산점</h3>
+            <div class="project-cat">의류매장 · 대구 두산동 · 20평대</div>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://www.instagram.com/id.beyond/p/DhADKEzjnaE/">Instagram 12.18 ↗</a>
+            <a class="project-link" href="https://www.instagram.com/id.beyond/p/DhAC8UhjiX6/">12.19 ↗</a>
+          </div>
+        </div>
+        <p class="project-desc">곡선 벽과 간접조명으로 부드럽게, 블랙 카운터로 또렷하게. 비움과 대비가 만든 공간입니다.</p>
+        <div class="gallery-grid">
+          <div class="photo-tile" data-src="images/nini-01.jpg" data-cap="AND NINI 두산점 · 곡선 벽과 우드 플로어">
+            <img src="images/nini-01.jpg" alt="AND NINI 두산점 곡선 벽과 우드 플로어" loading="lazy" />
+            <div class="photo-cap"><strong>곡선 벽</strong><span>우드 플로어와 벽등</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/nini-02.jpg" data-cap="AND NINI 두산점 · 매장 전경 (블랙 카운터와 행거)">
+            <img src="images/nini-02.jpg" alt="AND NINI 두산점 매장 전경 — 블랙 카운터와 행거" loading="lazy" />
+            <div class="photo-cap"><strong>매장 전경</strong><span>블랙 카운터 · 행거</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/nini-03.jpg" data-cap="AND NINI 두산점 · 블랙 카운터">
+            <img src="images/nini-03.jpg" alt="AND NINI 두산점 블랙 카운터" loading="lazy" />
+            <div class="photo-cap"><strong>블랙 카운터</strong><span>화이트 벽과의 대비</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/nini-04.jpg" data-cap="AND NINI 두산점 · 곡선 벽 간접조명">
+            <img src="images/nini-04.jpg" alt="AND NINI 두산점 곡선 벽 간접조명" loading="lazy" />
+            <div class="photo-cap"><strong>곡선 벽</strong><span>간접조명 디테일</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/nini-05.jpg" data-cap="AND NINI 두산점 · 플랜트와 크롬 행거">
+            <img src="images/nini-05.jpg" alt="AND NINI 두산점 플랜트와 크롬 행거" loading="lazy" />
+            <div class="photo-cap"><strong>플랜트</strong><span>크롬 행거</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/nini-06.jpg" data-cap="AND NINI 두산점 · 펜던트 조명과 행거 존">
+            <img src="images/nini-06.jpg" alt="AND NINI 두산점 펜던트 조명과 행거 존" loading="lazy" />
+            <div class="photo-cap"><strong>펜던트 조명</strong><span>행거 존</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" id="work-onpt">
+        <div class="project-head">
+          <div>
+            <div class="project-index">03 · 2026.09 준공</div>
+            <h3 class="project-name">ONPT 재활피티샵</h3>
+            <div class="project-cat">재활 PT 스튜디오 · 대구 범어동 · 20평대 · ONPT studio</div>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://www.instagram.com/id.beyond/p/DhAC3GiDueq/">Instagram 게시물 ↗</a>
+          </div>
+        </div>
+        <p class="project-desc">공간이 주는 따뜻함에서 회복이 시작된다. 밝은 우드와 따뜻한 벽체 색의 조화로 긴장 없이 머물 수 있는 분위기를 만들었습니다.</p>
+        <div class="gallery-grid">
+          <div class="photo-tile" data-src="images/onpt-01.jpg" data-cap="ONPT 재활피티샵 · 리셉션 (ONPT studio 사인)">
+            <img src="images/onpt-01.jpg" alt="ONPT 재활피티샵 리셉션 — ONPT studio 사인" loading="lazy" />
+            <div class="photo-cap"><strong>리셉션</strong><span>ONPT studio 사인</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/onpt-02.jpg" data-cap="ONPT 재활피티샵 · 트레이닝 룸 미러 월">
+            <img src="images/onpt-02.jpg" alt="ONPT 재활피티샵 트레이닝 룸 미러 월" loading="lazy" />
+            <div class="photo-cap"><strong>트레이닝 룸</strong><span>미러 월</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/onpt-03.jpg" data-cap="ONPT 재활피티샵 · 소도구 선반과 체성분 측정기">
+            <img src="images/onpt-03.jpg" alt="ONPT 재활피티샵 소도구 선반과 체성분 측정기" loading="lazy" />
+            <div class="photo-cap"><strong>소도구 선반</strong><span>체성분 측정기</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/onpt-04.jpg" data-cap="ONPT 재활피티샵 · 재활 베드와 유리 파티션">
+            <img src="images/onpt-04.jpg" alt="ONPT 재활피티샵 재활 베드와 유리 파티션" loading="lazy" />
+            <div class="photo-cap"><strong>재활 베드</strong><span>유리 파티션</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/onpt-05.jpg" data-cap="ONPT 재활피티샵 · 트레이닝 존">
+            <img src="images/onpt-05.jpg" alt="ONPT 재활피티샵 트레이닝 존" loading="lazy" />
+            <div class="photo-cap"><strong>트레이닝 존</strong><span>웨이트 기구</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/onpt-06.jpg" data-cap="ONPT 재활피티샵 · 외관 간판 (ONPT studio)">
+            <img src="images/onpt-06.jpg" alt="ONPT 재활피티샵 외관 간판 — ONPT studio" loading="lazy" />
+            <div class="photo-cap"><strong>외관 간판</strong><span>ONPT studio</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-past" id="work-lallure">
+        <div class="project-head">
+          <div>
+            <div class="project-index">이전 작업</div>
+            <h3 class="project-name">L'ALLURE</h3>
+            <div class="project-cat">의류매장 · Flagship Store</div>
+          </div>
+        </div>
+        <p class="project-desc">파사드와 메인 홀, 카운터 · 미러 월, 디스플레이 존까지 담은 의류매장 프로젝트입니다.</p>
+        <div class="gallery-grid gallery-landscape">
+          <div class="photo-tile" data-src="images/facade.jpg" data-cap="L'ALLURE · 외부 파사드">
+            <img src="images/facade.jpg" alt="L'ALLURE 프로젝트 외부 파사드" loading="lazy" />
+            <div class="photo-cap"><strong>외부 파사드</strong><span>L'ALLURE</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/interior-1.jpg" data-cap="L'ALLURE · 메인 홀 및 피팅룸 동선">
+            <img src="images/interior-1.jpg" alt="L'ALLURE 메인 홀 및 피팅룸 동선" loading="lazy" />
+            <div class="photo-cap"><strong>메인 홀 · 피팅룸</strong><span>간접조명 &amp; 우드 플로어</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/interior-2.jpg" data-cap="L'ALLURE · 테라조 카운터 및 미러 월">
+            <img src="images/interior-2.jpg" alt="L'ALLURE 테라조 카운터 및 미러 월" loading="lazy" />
+            <div class="photo-cap"><strong>카운터 · 미러 월</strong><span>테라조 데스크 &amp; 스텐 행거</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/interior-3.jpg" data-cap="L'ALLURE · 쇼윈도 및 디스플레이 존">
+            <img src="images/interior-3.jpg" alt="L'ALLURE 쇼윈도 및 디스플레이 존" loading="lazy" />
+            <div class="photo-cap"><strong>디스플레이 존</strong><span>반투명 창호 &amp; 벽면 행거</span></div>
+          </div>
+          <div class="photo-tile" data-src="images/interior-4.jpg" data-cap="L'ALLURE · 행거 배치 및 중앙 동선">
+            <img src="images/interior-4.jpg" alt="L'ALLURE 행거 배치 및 중앙 동선" loading="lazy" />
+            <div class="photo-cap"><strong>중앙 동선</strong><span>모듈 스텐 행거 레이아웃</span></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="more-box">
+        <span>다양한 상업·주거 프로젝트 아카이브는 아래 채널에서 확인하실 수 있습니다.</span>
+        <div class="more-links">
+          <a href="https://www.instagram.com/id.beyond/" class="text-link">Instagram @id.beyond ↗</a>
+          <a href="https://blog.naver.com/idbeyond" class="text-link">Blog ↗</a>
+          <a href="https://map.naver.com/p/entry/place/1382938419" class="text-link">Map ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-head">
+        <h2 class="section-title">Process</h2>
+        <span class="section-note">기획부터 준공까지 일관된 디렉팅</span>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-title">상담 · 현장 진단</div>
+          <div class="step-desc">프로젝트 목적과 공간의 조건을 파악하고 방향성을 함께 정의합니다.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-title">기획 · 3D 디자인</div>
+          <div class="step-desc">동선 계획과 물성·조명 콘셉트를 3D 시뮬레이션으로 정밀하게 구체화합니다.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-title">예산 · 공정 설계</div>
+          <div class="step-desc">범위와 마감 기준에 맞춘 합리적인 견적과 실행 일정을 확정합니다.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-title">시공 · 디렉팅 완료</div>
+          <div class="step-desc">착공부터 최종 마감 디테일까지 책임 관리해 설계 의도를 그대로 구현합니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="form-layout">
+        <div class="form-intro">
+          <h2>Project<br />Inquiry</h2>
+          <p>
+            새로운 공간을 준비 중이신가요?<br />
+            아래 <strong>4가지 기본 정보</strong>를 남겨 주시면 검토 후 대표가 직접 연락드리겠습니다.
+          </p>
+          <div class="direct-card">
+            <div style="font-size:12px; color:var(--ink-muted); letter-spacing:0.04em;">DIRECT LINE</div>
+            <a href="tel:010-5515-8577" class="direct-num">010-5515-8577</a>
+            <div style="font-size:13px; color:var(--ink-muted);">대구 · 경북 · 예약 상담</div>
+          </div>
+        </div>
+
+        <form class="form-sheet" id="inquiryForm" novalidate>
+          <div class="field">
+            <label for="fPhone">01. 연락처<span class="req">*</span></label>
+            <input id="fPhone" class="input" type="tel" inputmode="tel" placeholder="010-0000-0000" required />
+          </div>
+
+          <div class="field">
+            <label>02. 공간 유형<span class="req">*</span></label>
+            <div class="type-grid" id="typeGrid">
+              <button type="button" class="type-chip selected" data-val="상업공간">상업공간</button>
+              <button type="button" class="type-chip" data-val="뷰티·의료">뷰티·의료</button>
+              <button type="button" class="type-chip" data-val="카페·F&B">카페·F&amp;B</button>
+              <button type="button" class="type-chip" data-val="쇼룸·리테일">쇼룸·리테일</button>
+              <button type="button" class="type-chip" data-val="오피스·브랜딩">오피스·브랜딩</button>
+              <button type="button" class="type-chip" data-val="주거공간">주거공간</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fPlace">03. 지역 · 면적<span class="req">*</span></label>
+            <input id="fPlace" class="input" type="text" placeholder="예: 대구 수성구 / 약 40평" required />
+          </div>
+
+          <div class="field">
+            <label for="fBudget">04. 예산 범위 · 예정 일정<span class="req">*</span></label>
+            <input id="fBudget" class="input" type="text" placeholder="예: 협의 / 2027년 상반기 착공 예정" required />
+          </div>
+
+          <div class="field">
+            <label for="fMemo">프로젝트 메모 (선택)</label>
+            <textarea id="fMemo" class="textarea" placeholder="원하시는 방향성, 브랜드 컨셉, 통화 편한 시간 등"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">프로젝트 문의 접수 →</button>
+
+          <div class="form-msg" id="formMsg"></div>
+          <div class="form-done" id="formDone">
+            <strong>프로젝트 문의가 접수되었습니다.</strong><br />
+            확인 후 대표(010-5515-8577)가 직접 연락드리겠습니다. 접수 내역은 상단 <strong>문의함</strong>에서 확인하실 수 있습니다.
+          </div>
+
+          <div class="form-disclaimer">
+            ※ 현재 피클 앱 안에서는 접수 내역이 상단 <strong>문의함</strong>에 저장됩니다. 외부 공개용 정식 도메인 연결 시 대표님 휴대폰·메일 알림으로 연동합니다.
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>BEYOND INTERIOR DESIGN</strong> · Daegu · Gyeongbuk (대구 북구 침산로 162-17)</div>
+      <div>010-5515-8577 · @id.beyond</div>
+    </footer>
+  </div>
+</main>
+
+<main id="view-inbox" class="view">
+  <div class="wrap">
+    <div class="inbox-head">
+      <div>
+        <h2 class="section-title">대표 전용 문의함</h2>
+        <div class="section-note" style="margin-top:4px;">전화번호·업종·평수·예산을 남긴 진성 문의만 모입니다.</div>
+      </div>
+      <button type="button" class="btn btn-outline" id="backToSite" style="min-height:42px; font-size:13px;">홈페이지로 돌아가기</button>
+    </div>
+    <div class="inbox-list" id="inboxList"></div>
+  </div>
+</main>
+
+<div class="sticky-bar">
+  <div class="sticky-inner">
+    <a href="tel:010-5515-8577" class="bar-btn call">전화</a>
+    <a href="https://map.naver.com/p/entry/place/1382938419" class="bar-btn call">지도</a>
+    <button type="button" class="bar-btn apply" id="barApply">프로젝트 문의</button>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 확대 보기">
+  <img id="lbImg" src="" alt="" />
+  <div class="lightbox-bar">
+    <span id="lbCap"></span>
+    <button type="button" class="lightbox-close" id="lbClose">닫기</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var PREFIX = "beyond_lead_";
+  var selectedType = "상업공간";
+
+  function getLeads() {
+    var list = [];
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (k && k.indexOf(PREFIX) === 0) {
+        try {
+          var item = JSON.parse(localStorage.getItem(k));
+          if (item && item.id) list.push(item);
+        } catch (e) {}
+      }
+    }
+    list.sort(function (a, b) { return (b.createdAt || 0) - (a.createdAt || 0); });
+    return list;
+  }
+
+  function updateBadge() {
+    var el = document.getElementById("leadCount");
+    if (el) el.textContent = String(getLeads().length);
+  }
+
+  function esc(str) {
+    return String(str || "").replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c];
+    });
+  }
+
+  function formatTime(ts) {
+    var d = new Date(ts || Date.now());
+    var m = d.getMonth() + 1;
+    var day = d.getDate();
+    var hh = String(d.getHours()).padStart(2, "0");
+    var mm = String(d.getMinutes()).padStart(2, "0");
+    return d.getFullYear() + "." + m + "." + day + " " + hh + ":" + mm;
+  }
+
+  function renderInbox() {
+    var box = document.getElementById("inboxList");
+    var leads = getLeads();
+    updateBadge();
+    if (!leads.length) {
+      box.innerHTML = '<div class="empty-state">아직 접수된 문의가 없어요.<br />홈페이지 하단 <strong>Project Inquiry</strong> 폼에 테스트로 한 건 남겨 보시면 여기에 바로 들어옵니다.</div>';
+      return;
+    }
+    box.innerHTML = leads.map(function (lead) {
+      var tel = String(lead.phone || "").replace(/[^0-9+]/g, "");
+      var memoHtml = lead.memo
+        ? '<span><strong>메모</strong>' + esc(lead.memo) + '</span>'
+        : '';
+      return (
+        '<div class="lead-card">' +
+          '<div class="lead-top">' +
+            '<span class="lead-phone">' + esc(lead.phone) + '</span>' +
+            '<span class="lead-time">' + formatTime(lead.createdAt) + '</span>' +
+          '</div>' +
+          '<div class="lead-facts">' +
+            '<span><strong>업종</strong>' + esc(lead.bizType) + '</span>' +
+            '<span><strong>동네·평수</strong>' + esc(lead.place) + '</span>' +
+            '<span><strong>예산·시기</strong>' + esc(lead.budget) + '</span>' +
+            memoHtml +
+          '</div>' +
+          '<div class="lead-actions">' +
+            '<a class="btn btn-primary" href="tel:' + esc(tel) + '">바로 전화</a>' +
+            '<button type="button" class="btn btn-outline" data-del="' + esc(lead.id) + '">삭제</button>' +
+          '</div>' +
+        '</div>'
+      );
+    }).join("");
+
+    var dels = box.querySelectorAll("[data-del]");
+    dels.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-del");
+        localStorage.removeItem(PREFIX + id);
+        renderInbox();
+      });
+    });
+  }
+
+  function showView(name, scrollSel) {
+    document.getElementById("view-site").classList.toggle("active", name === "site");
+    document.getElementById("view-inbox").classList.toggle("active", name === "inbox");
+    document.querySelectorAll(".nav-btn").forEach(function (b) {
+      var match = (name === "inbox" && b.getAttribute("data-view") === "inbox") ||
+                  (name === "site" && scrollSel && b.getAttribute("data-scroll") === scrollSel);
+      b.classList.toggle("active", Boolean(match));
+    });
+    if (name === "inbox") {
+      renderInbox();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else if (scrollSel) {
+      setTimeout(function () {
+        var target = document.querySelector(scrollSel);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 30);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
+  document.querySelectorAll(".nav-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      showView(btn.getAttribute("data-view"), btn.getAttribute("data-scroll"));
+    });
+  });
+
+  document.getElementById("brandHome").addEventListener("click", function (e) {
+    e.preventDefault();
+    showView("site", null);
+  });
+
+  document.getElementById("backToSite").addEventListener("click", function () {
+    showView("site", null);
+  });
+
+  document.getElementById("barApply").addEventListener("click", function () {
+    showView("site", "#contact");
+  });
+
+  document.getElementById("heroApply").addEventListener("click", function (e) {
+    e.preventDefault();
+    showView("site", "#contact");
+  });
+
+  // Type chips
+  document.querySelectorAll(".type-chip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      document.querySelectorAll(".type-chip").forEach(function (c) { c.classList.remove("selected"); });
+      chip.classList.add("selected");
+      selectedType = chip.getAttribute("data-val");
+    });
+  });
+
+  // Form submit
+  var form = document.getElementById("inquiryForm");
+  var formMsg = document.getElementById("formMsg");
+  var formDone = document.getElementById("formDone");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    formMsg.textContent = "";
+    formMsg.className = "form-msg";
+    formDone.classList.remove("show");
+
+    var phone = document.getElementById("fPhone").value.trim();
+    var place = document.getElementById("fPlace").value.trim();
+    var budget = document.getElementById("fBudget").value.trim();
+    var memo = document.getElementById("fMemo").value.trim();
+
+    if (phone.replace(/[^0-9]/g, "").length < 9) {
+      formMsg.textContent = "연락 받으실 전화번호를 정확히 입력해 주세요.";
+      formMsg.className = "form-msg err";
+      document.getElementById("fPhone").focus();
+      return;
+    }
+    if (!place) {
+      formMsg.textContent = "동네와 대략적인 평수를 입력해 주세요.";
+      formMsg.className = "form-msg err";
+      document.getElementById("fPlace").focus();
+      return;
+    }
+    if (!budget) {
+      formMsg.textContent = "예상 예산이나 오픈 시기를 입력해 주세요.";
+      formMsg.className = "form-msg err";
+      document.getElementById("fBudget").focus();
+      return;
+    }
+
+    var id = String(Date.now()) + "_" + Math.floor(Math.random() * 1000);
+    var lead = {
+      id: id,
+      phone: phone,
+      bizType: selectedType,
+      place: place,
+      budget: budget,
+      memo: memo,
+      createdAt: Date.now()
+    };
+
+    localStorage.setItem(PREFIX + id, JSON.stringify(lead));
+    form.reset();
+    document.querySelectorAll(".type-chip").forEach(function (c, i) {
+      c.classList.toggle("selected", i === 0);
+    });
+    selectedType = "상업공간";
+    formDone.classList.add("show");
+    updateBadge();
+  });
+
+  // Lightbox
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCap = document.getElementById("lbCap");
+  function openLb(src, cap) {
+    lbImg.src = src;
+    lbImg.alt = cap || "";
+    lbCap.textContent = cap || "";
+    lb.classList.add("open");
+  }
+  function closeLb() {
+    lb.classList.remove("open");
+    lbImg.src = "";
+  }
+  document.querySelectorAll("[data-src]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      openLb(el.getAttribute("data-src"), el.getAttribute("data-cap"));
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  lb.addEventListener("click", function (e) {
+    if (e.target === lb) closeLb();
+  });
+
+  updateBadge();
+})();
+</script>
+</body>
+</html>
